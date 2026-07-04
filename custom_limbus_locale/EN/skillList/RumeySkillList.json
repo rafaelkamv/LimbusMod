@@ -1,0 +1,210 @@
+{
+    "8888888": {
+        "id": "8888888",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[TurnStartBattle] At 1+ [SewOneSeams], replace this Skill with \"Not Even Worth A Patchwork.\" (one per turn)\n- Prioritize the Skill on the leftmost Slot's bottom row on the Dashboard\n[BeforeUse] At less than 1 [SewOneSeams] use as a Skill 1\n[WhenUse] gain 3 [Breath] Count\n[WhenUse] At 6+ [Breath], gain 1 [Breath] Count",
+                "name": "Excess Threads",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 2 [Laceration]\n[OnSucceedAttack] Inflict 1 [Laceration] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Gain 3 [Breath]\n[OnSucceedAttack] Inflict 1 [Laceration] Count\n[CriticalOnSucceedAttack] Gain 1 [Agility]"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "8888889": {
+        "id": "8888889",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[TurnStartBattle] At 3+ [SewOneSeams], replace this Skill with \"It Is About Time You Awakened From It.\" (one per turn)\n- Prioritize the Skill on the leftmost Slot's bottom row on the Dashboard\n[BeforeUse] At less than 3 [SewOneSeams] use as a Skill 2\n[WhenUse] If the target has [CutOneThreads], gain +1 Clash Power\n[WhenUse] At 6+ [Breath], Coin Power +1\n[WhenUse] Gain 2 [Breath] Count",
+                "name": "\"Still... So Ridiculously... Juvenile...\"",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Gain 2 [Breath]\n[CriticalOnSucceedAttack] Inflict 2 [Laceration]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 1 [Laceration] Count\n[CriticalOnSucceedAttack] Inflict 2 [Laceration]\n[CriticalOnSucceedAttack] Gain 2 [Agility]"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888810": {
+        "id": "88888810",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[TurnStartBattle] At 5 [SewOneSeams], replace this Skill with \"Father, I Hope You Are Well.\" (one per turn)\n- Prioritize the Skill on the leftmost Slot's bottom row on the Dashboard\n[BeforeUse] At less than 5 [SewOneSeams] use as a Skill 3\n[WhenUse] If the target has [CutOneThreads], gain +2 Clash Power\n[WhenUse] At 8+ [Breath], Coin Power +2\n[WhenUse] Gain 4 [Breath] Count\n[WhenUse]Deal +5% damage for every [Laceration] on the target (max 50%)",
+                "name": "\"A Demise Tailored Just For You. Do You Like It?\"",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 4 [Laceration]\n[OnSucceedAttack] Inflict 2 [Laceration] Count\n[CriticalOnSucceedAttack] Gain 2 [Agility]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 2 [Laceration]\n[OnSucceedAttack] Inflict 1 [Laceration] Count\n[CriticalOnSucceedAttack] Inflict 2 [Binding]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Gain 1 [Agility]\n[CriticalOnSucceedAttack] Inflict 1 [Binding]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 3 [Laceration]\n[OnSucceedAttack] Inflict 3 [Laceration]\n[CriticalOnSucceedAttack] Activate [Laceration] on target. Target loses 1 [Laceration] Count"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888811": {
+        "id": "88888811",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "idk",
+                "name": "\"Placeholder Defensive Skill\"",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "bro"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888812": {
+        "id": "88888812",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[WhenUse] Clash Power +1 for every 10 [Laceration] on the target (max 2)\n[WhenUse] If the main target of this skill has [CutOneThreads], gain +1 Base Power\n[WhenUse] Consume up to 2 [SewOneSeams] and gain 1 [AttackUp] for every 1 [SewOneSeams] consumed",
+                "name": "\"Not Even Worth A Patchwork.\"",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 3 [Laceration]\n[OnSucceedAttack] Inflict 1 [Laceration] Count\n[CriticalOnSucceedAttack] Inflict 2 [Laceration]\n[CriticalOnSucceedAttack] Inflict 1 [Laceration] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 2 [Laceration]\n[OnSucceedAttack] Inflict 1 [Laceration] Count\n[CriticalOnSucceedAttack] Inflict 2 [Binding]"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888813": {
+        "id": "88888813",
+        "levelList": [
+            {
+                "level": 2,
+                "desc": "[WhenUse] Clash Power +1 for every 10 [Laceration] on the target (max 3)\n[WhenUse] Final Power +2 for every 20 [Laceration] on the target (max 4)\n[WhenUse] Consume up to 3 [SewOneSeams] and gain 2 [AttackUp] for every 1 [SewOneSeams] consumed",
+                "name": "\"It Is About Time You Awakened From It.\"",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\nDeal +2.5% damage for every [Laceration] on the main target (max 25%)\n[OnSucceedAttack] Inflict 2 [Laceration]\n[OnSucceedAttack] Inflict 1 [Laceration] Count\n[CriticalOnSucceedAttack] Activate [Laceration] on target. Target loses 1 [Laceration] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\nDeal +2.5% damage for every [Laceration] on the main target (max 50%)\n[OnSucceedAttack] Inflict 2 [Laceration]\n[OnSucceedAttack] Inflict 2 [Laceration] Count\n[CriticalOnSucceedAttack] Activate [Laceration] on target. Target loses 1 [Laceration] Count"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888814": {
+        "id": "88888814",
+        "levelList": [
+            {
+                "level": 3,
+                "desc": "[WideAreaRampage]\nThis Skill's Coin Power does not change; instead for every net Coin Power increase, Final Power +5 and deal +25% damage (this Skill is not affected by [Paralysis])\nFinal Power +2 for every 10 [Laceration] on the target (max 4)\n- Convert all Coins on this Skill to [SuperCoin]s\n- Inflict 1 [Laceration] or gain 1 [Breath] for every hit of this skill\n- Clash Power +2\n- Gain 4 [Breath] and +4 [Breath] Count\n[EndSkill] Inflict 3 [Binding] and 3 [Vulnerable] to all targets this unit hit",
+                "name": "\"Father, I Hope You Are Well.\"",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": []
+                    },
+                    {
+                        "coindescs": []
+                    },
+                    {
+                        "coindescs": []
+                    },
+                    {
+                        "coindescs": []
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[CriticalOnSucceedAttack] Deal Slash damage equal to ([Laceration] x 0.1)% of this Coin's final damage"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

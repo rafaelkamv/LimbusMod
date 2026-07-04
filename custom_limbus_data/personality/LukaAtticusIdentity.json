@@ -1,0 +1,147 @@
+{
+    "list": [
+        {
+            "id": 9999994,
+            "appearance": "10511_Meursault_CinqAppearance",
+            "characterId": "5",
+            "panicType": 9999,
+            "season": 8000,
+            "isPlusCoinUnit": true,
+            "additionalAttachment": "LIMITED",
+            "promotionId": 0,
+            "unitKeywordList": [
+                "SMALL",
+                "UNIQUE_COLOR",
+                "FIXER",
+                "CINQ",
+                "DEFENSECYCLE_88888829_88888830"
+            ],
+            "associationList": [],
+            "skillKeywordList": [
+                "Combustion",
+                "Breath"
+            ],
+            "defenseSkillIDList": [
+                88888829,
+                88888830
+            ],
+            "panicSkillOnErosion": 1000104,
+            "slotWeightConditionList": [
+                "Default1"
+            ],
+            "initBuffList": [
+                {
+                    "level": 4,
+                    "list": [
+                        {
+                            "buff": "Volonta",
+                            "stack": 0
+                        },
+                        {
+                            "buff": "GreyEclipseShin",
+                            "stack": 0
+                        }
+                    ]
+                }
+            ],
+            "rank": 3,
+            "hp": {
+                "defaultStat": 5600,
+                "incrementByLevel": 0
+            },
+            "defCorrection": 93,
+            "minSpeedList": [
+                10,
+                10,
+                10,
+                10
+            ],
+            "maxSpeedList": [
+                18,
+                18,
+                18,
+                18
+            ],
+            "uniqueAttribute": "WHITE",
+            "mentalConditionInfo": {
+                "add": [
+                    {
+                        "level": 1,
+                        "conditionIDList": [
+                            {
+                                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+                            },
+                            {
+                                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+                            },
+                            {
+                                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+                            }
+                        ]
+                    }
+                ],
+                "min": [
+                    {
+                        "level": 1,
+                        "conditionIDList": [
+                            {
+                                "conditionID": "OnDieAllyAsLevelRatio10"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "breakSection": {
+                "sectionList": [
+                    40
+                ]
+            },
+            "resistInfo": {
+                "atkResistList": [
+                    {
+                        "type": "SLASH",
+                        "value": 0.5
+                    },
+                    {
+                        "type": "PENETRATE",
+                        "value": 0.5
+                    },
+                    {
+                        "type": "HIT",
+                        "value": 1
+                    }
+                ]
+            },
+            "attributeList": [
+                {
+                    "skillId": 88888822,
+                    "number": 3
+                },
+                {
+                    "skillId": 88888823,
+                    "number": 2
+                },
+                {
+                    "skillId": 88888824,
+                    "number": 1
+                },
+                {
+                    "skillId": 88888825,
+                    "number": 0
+                },
+                {
+                    "skillId": 88888826,
+                    "number": 0
+                },
+                {
+                    "skillId": 88888827,
+                    "number": 0
+                },
+                {
+                    "skillId": 88888828,
+                    "number": 0
+                }
+            ]
+        }
+    ]
+}

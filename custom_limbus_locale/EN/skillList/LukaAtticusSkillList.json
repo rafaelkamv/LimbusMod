@@ -1,0 +1,268 @@
+{
+    "88888822": {
+        "id": "88888822",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "Deal +25% damage for every 3 [Combustion] on the target (max 75%)\nIf this unit's speed is faster than the target's, gain +1 Coin Power for every 3 Speed difference (max 2)\n[WhenUse] Gain +3 [Breath] Count",
+                "name": "Prima Luce",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 2 [Combustion]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 1 [Combustion]\n[CriticalOnSucceedAttack] Inflict +2 [Combustion] Count"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888823": {
+        "id": "88888823",
+        "levelList": [
+            {
+                "level": 2,
+                "desc": "If this unit's speed is faster than the target's, gain +1 Coin Power for every 2 Speed difference (max 2)\n[WhenUse] If the main target has 20+ [Combustion] Count, deal +25% more damage\n[WinDuel] Gain 3 [Breath] Count\nInflict +1 additional [PenetrateTakeDamageUp] for every 3 [Volonta] on self (max 2)",
+                "name": "Passo del Duellante",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Gain 2 [Breath]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 3 [Combustion]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 2 [Combustion] Count\n[OnSucceedAttack] Inflict 1 [PenetrateTakeDamageUp] for every 5[Combustion] on the main target (max 2 per turn)"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888824": {
+        "id": "88888824",
+        "levelList": [
+            {
+                "level": 3,
+                "desc": "If this unit's speed is faster than the target's, gain +1 Coin Power for every 2 Speed difference (max 3)\n[WhenUse] If the target has 25+ [Combustion] deal +50% damage\n[WhenUse] Gain 3 [PenetrateDamageUp] next turn (once per turn)\n[WhenUse] Gain 4 [Breath]",
+                "name": "Giudizio Finale - Striscia",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 4 [Combustion]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict +3 [Combustion] Count\n[OnSucceedAttack] If the target has 1+ [PenetrateTakeDamageUp], gain 2 [PenetrateDamageUp] (once per turn)\n[CriticalOnSucceedAttack] Deal Pierce damage equal to ([Volonta] on self + [Combustion] on the target])% of this Coin's final damage (max 40%)\n[CriticalOnSucceedAttack] Use \"Rapido Impalamento\" as an Unopposed Attack against the attacker (once per turn)"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888825": {
+        "id": "88888825",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[CantDuel]\nThis Skill does not trigger Defense Skills and cannot gain E.G.O resources\nIf the enemy has less than 25% HP, deal +125% damage\n[WhenUse] Gain 3 [Breath]\nGain additional +1 [Breath] Count for every 2 [Volonta] on self",
+                "name": "Rapido Impalamento",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 2 [Combustion]\n[CriticalOnSucceedAttack] Inflict +2 [Combustion] Count"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888826": {
+        "id": "88888826",
+        "levelList": [
+            {
+                "level": 2,
+                "desc": "[WhenUse] Clash Power +1 for every 4 [Breath] on self (max 3)\n[WhenUse] Deal +10% damage for every type of negative on target (max 50%)",
+                "name": "Read Ahead",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 3 [Combustion]\n[CriticalOnSucceedAttack] Inflict +2 [Combustion] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 3 [Combustion]\n[CriticalOnSucceedAttack] Gain 1 [PenetrateResultUp] for every 2 [Volonta] on self next turn (max 3)"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888827": {
+        "id": "88888827",
+        "levelList": [
+            {
+                "level": 3,
+                "desc": "If this unit's speed is faster then the main target's, gain +1 Coin Power for every 2 Speed difference (max 3)\nDeal +15% damage for every 10 [Combustion] on the main target (max 45%)\n[WhenUse] Gain 2 [PenetrateResultUp] next turn (once per turn)\n[WhenUse] At 0+ SP, generate 2 Mang (望)\n[WinDuel] Gain 5 [Breath]\nGain +3 additional [Breath] Count for every 2 [Volonta] on self (max 2)\n[EndSkill] Lose 50% [Volonta] Stack on self",
+                "name": "Committed Thrust",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 4 [Combustion]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 4 [Combustion]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 2 [PierceTakeDamageUp]\n[CriticalOnSucceedAttack] Reuse this coin (once per skill)\n[ReUseOnSucceedAttack] At 6+ [Volonta] gain 2 [PenetrateResultUp] next turn (once per turn)"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888828": {
+        "id": "88888828",
+        "levelList": [
+            {
+                "level": 3,
+                "desc": "[WideAreaRampage]\nDeal +10% damage for every 5 [Combustion] on the main target (max 100%)\nDeal +50% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Part)\n[StartBattle]\n- Gain 10 [Breath]\n- Does not gain [Volonta] for this turn\n[WhenUse]\n- Consume all [Volonta]\n- Gain +15% damage for every [Volonta] Consumed\n- At 0+ SP, generate 3 Mang (望)\n- Coin Power +2, deal +100% damage\n[EndSkill] Lose 50% of current [Breath] and [Breath] Count",
+                "name": "Finishing Touch",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 2 [Combustion]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict +2 [Combustion] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 2 [Combustion]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 5 [Vibration]\n[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888829": {
+        "id": "88888829",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "Upon successfully evading all Coins on a Skill, use \"Fendente Rapido\" as an Unopposed Attack against the attacker (once per turn)\n[StartBattle] Gain 2 [Breath]\n[WhenUse] Base Power +2 for every 3 [Volonta] stack on self\n[OnSucceedEvade] Inflict 1 [Burn] (4 times per turn)",
+                "name": "Un Tentativo Vano.",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": ""
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888830": {
+        "id": "88888830",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[DuelCounter]\nDeal +50% damage for every type of negative effects on the target (max 100%)\n[WhenUse] Coin Power +1 for every 2 [Breath] on self (max 3)\n[WhenUse] Gain 1 [PenetrateResultUp] for every 6 [Volonta] on self",
+                "name": "Eyes Up Here.",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 3 [Combustion]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict +2 [Combustion] Count"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

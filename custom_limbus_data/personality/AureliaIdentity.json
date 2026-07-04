@@ -1,0 +1,142 @@
+{
+  "list": [
+    {
+      "id": 9999991,
+      "appearance": "10213_Faust_Shi_EastAppearance",
+      "unitKeywordList": [
+        "SMALL",
+        "SkywardMessenger",
+        "HIDDEN_KEYWORD",
+        "Seraphim"
+      ],
+      "associationList": [],
+      "skillKeywordList": [
+        "Laceration",
+        "Sinking",
+        "Breath"
+      ],
+      "characterId": 1,
+      "panicType": 9999,
+      "season": 8000,
+      "isPlusCoinUnit": true,
+      "additionalAttachment": "LIMITED",
+      "promotionId": 0,
+      "defenseSkillIDList": [
+        8888884
+      ],
+      "initBuffList": [
+        {
+          "level": 1,
+          "list": [
+            {
+              "buff": "SoulFracture",
+              "stack": 0
+            },
+            {
+              "buff": "SoulMark",
+              "stack": 0
+            }
+          ]
+        }
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 90,
+        "incrementByLevel": 5
+      },
+      "defCorrection": -2,
+      "minSpeedList": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "maxSpeedList": [
+        7,
+        8,
+        10,
+        10
+      ],
+      "uniqueAttribute": "INDIGO",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+              },
+              {
+                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+              },
+              {
+                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnDieAllyAsLevelRatio10"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          15
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.75
+          },
+          {
+            "type": "PENETRATE",
+            "value": 0.75
+          },
+          {
+            "type": "HIT",
+            "value": 0.75
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 8888881,
+          "number": 3
+        },
+        {
+          "skillId": 8888882,
+          "number": 2
+        },
+        {
+          "skillId": 8888883,
+          "number": 1
+        },
+        {
+          "skillId": 8888885,
+          "number": 0
+        },
+        {
+          "skillId": 8888886,
+          "number": 0
+        },
+        {
+          "skillId": 8888887,
+          "number": 0
+        }
+      ]
+    }
+  ]
+}

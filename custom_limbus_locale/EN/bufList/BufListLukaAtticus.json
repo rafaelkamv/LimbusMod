@@ -1,0 +1,20 @@
+{
+    "GreyEclipseShin": {
+        "id": "GreyEclipseShin",
+        "name": "Shin (心) - The Grey Eclipse",
+        "desc": "- Min & Max Speed +4\n- Base Skills gain +2 more Poise Potency and Count\n- Base Skills inflict +5 more Burn and Tremor Potency and Count\n- If this unit's speed is faster than the target's, deal +10% damage for every 2 speed difference",
+        "flavor": ""
+    },
+    "Volonta": {
+        "id": "Volonta",
+        "name": "Volontá",
+        "desc": "- Max Stack: 12\n- Can gain up to 4 stacks per turn\n- For every 2 Volontá, Clash Power +1 (max 6)",
+        "flavor": "Witnesses often describe Luka's duels as strangely one-sided. Not because he overwhelms his opponents from the start, but because each passing moment seems to reinforce his conviction. As his resolve accumulates, hesitasion disappears, his strikes grow more precise, and the outcome becomes increasingly difficult to change."
+    },
+    "Attilio": {
+        "id": "Attilio",
+        "name": "Attilio",
+        "desc": "Deal +10% more damage on Critical Hit",
+        "flavor": "A Rapier, custom built by his father that only Luka can Wield.\n\nThose struck by this sword won't be able to recover as critical strikes impale the Organs."
+    }
+}

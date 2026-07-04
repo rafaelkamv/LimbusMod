@@ -1,0 +1,19 @@
+{
+    "list": [
+        {
+            "personalityID": 9999993,
+            "battlePassiveList": [
+                {
+                    "level": 1,
+                    "passiveIDList": [
+                        7777774,
+                        7777775,
+                        7777776,
+                        7777777
+                    ]
+                }
+            ],
+            "supporterPassiveList": []
+        }
+    ]
+}

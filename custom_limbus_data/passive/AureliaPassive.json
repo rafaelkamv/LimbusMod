@@ -1,0 +1,26 @@
+{
+    "list": [
+        {
+            "id": 7777771,
+            "attributeStockCondition": [],
+            "requireIDList": [
+                "Modular/TIMING:EncounterStart/VALUE_0:getactivations/IF(VALUE_0=0):buff(Self,Divinity,1,0,0)",
+                "Modular/TIMING:EndBattle/IF(Ggethp{Self-%}<50):deactivebreak(Self,-1):breakrecover(Self):healhp(Self,15%)"
+            ]
+        },
+        {
+            "id": 7777772,
+            "attributeStockCondition": [],
+            "requireIDList": [
+                "Modular/TIMING:RoundStart/IF(Ggetbuff{Self-SoulFracture-stack}>0):clash(2)"
+            ]
+        },
+        {
+            "id": 7777773,
+            "attributeStockCondition": [],
+            "requireIDList": [
+                ""
+            ]
+        }
+    ]
+}

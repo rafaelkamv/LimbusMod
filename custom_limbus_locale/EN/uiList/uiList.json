@@ -1,0 +1,14 @@
+{
+    "UnitKeyword_SkywardMessenger": {
+        "id": "UnitKeyword_SkywardMessenger",
+        "content": "<color=#9B00FF>Messenger of Skyward</color>"
+    },
+    "UnitKeyword_Seraphim": {
+        "id": "UnitKeyword_Seraphim",
+        "content": "<color=#fac400>Seraphim</color>"
+    },
+    "UnitKeyword_TheEmperor": {
+        "id": "UnitKeyword_TheEmperor",
+        "content": "<color=#383838>T</color><color=#525252>h</color><color=#6C6C6C>e</color> <color=#A0A0A0>E</color><color=#BABABA>m</color><color=#C3C3C3>p</color><color=#CCCCCC>e</color><color=#D5D5D5>r</color><color=#DEDEDE>o</color><color=#E7E7E7>r</color>"
+    }
+}

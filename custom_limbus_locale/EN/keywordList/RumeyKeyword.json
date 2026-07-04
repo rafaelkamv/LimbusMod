@@ -1,0 +1,14 @@
+{
+    "SewOneSeams": {
+        "id": "SewOneSeams",
+        "name": "To Sew One's Seams",
+        "desc": "- Max Stack: 10\n- Spent by certain Skills",
+        "flavor": ""
+    },
+    "CutOneThreads": {
+        "id": "CutOneThreads",
+        "name": "To Cut One's Threads",
+        "desc": "- Max Stack: 1",
+        "flavor": ""
+    }
+}

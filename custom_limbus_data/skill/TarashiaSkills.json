@@ -1,0 +1,1192 @@
+{
+    "list": [
+        {
+            "id": 88888815,
+            "skillTier": 1,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "INDIGO",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S1",
+                    "viewType": "BATTLE",
+                    "targetNum": 1,
+                    "range": 0,
+                    "defaultValue": 8,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "Modular/TIMING:RoundStart/IF(Ggetbuff{Self-Ultima-stack}>2):insertskill(88888819,getskillskillslot{Self})"
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:BeforeUse/IF(Ggetbuff{Self-Ultima-stack}<3):changeskill(88888815)"
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Singularity",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 1,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Ultima",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 2,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnSTViaSumOfTwoBuffStackDivide_Sinking_Laceration",
+                            "buffData": {
+                                "buffOwner": "Target",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnWinDuel",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 4,
+                                "turn": 4,
+                                "activeRound": 1
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Singularity,stack)/IF(VALUE_0>1):buff(Target,Sinking,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Ultima,stack)/IF(VALUE_0>1):buff(Target,Combustion,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Singularity,stack)/IF(VALUE_0>1):buff(Target,Sinking,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Ultima,stack)/IF(VALUE_0>1):buff(Target,Combustion,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "turnLimit": 2,
+                                    "buffData": {
+                                        "buffKeyword": "AttackUp",
+                                        "target": "Self",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888816,
+            "skillTier": 2,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "INDIGO",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S2",
+                    "viewType": "BATTLE",
+                    "targetNum": 3,
+                    "range": 0,
+                    "defaultValue": 12,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "Modular/TIMING:EndSkill/IF(Ggetbuff{Self-Ultima-Stack}>3):skillsend(Self,LowestHPEnemy,88888820,atk,first)"
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Singularity",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 1,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Ultima",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 2,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnSTViaSumOfTwoBuffStackDivide_Sinking_Laceration",
+                            "buffData": {
+                                "buffOwner": "Target",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 4,
+                                "turn": 4,
+                                "activeRound": 0
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Singularity,stack)/IF(VALUE_0>1):buff(Target,Sinking,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Ultima,stack)/IF(VALUE_0>1):buff(Target,Combustion,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Singularity,stack)/IF(VALUE_0>1):buff(Target,Sinking,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Ultima,stack)/IF(VALUE_0>1):buff(Target,Combustion,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 2,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 2,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Singularity,stack)/IF(VALUE_0>1):buff(Target,Sinking,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Ultima,stack)/IF(VALUE_0>1):buff(Target,Combustion,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "VibrationExplosionOnSuccessCriticalAttackAndLoseTargetVibrationTurn1",
+                                    "value": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888817,
+            "skillTier": 3,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "CRIMSON",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S3",
+                    "viewType": "ENCOUNTER",
+                    "targetNum": 1,
+                    "range": 0,
+                    "defaultValue": 18,
+                    "skillLevelCorrection": 8,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "Modular/TIMING:RoundStart/IF(Ggetbuff{Self-Ultima-stack}=6):insertskill(88888821,getskillskillslot{Self})"
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Singularity",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 1,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Ultima",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 2,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 4
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnUseViaBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Laceration",
+                                "buffOwner": "Target",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnUseViaBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Sinking",
+                                "buffOwner": "Target",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnUseViaBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Vibration",
+                                "buffOwner": "Target",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 5,
+                                "turn": 5,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnEndSkill",
+                            "turnLimit": 1,
+                            "buffData": {
+                                "buffKeyword": "Singularity",
+                                "target": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 1
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Ultima",
+                                "target": "Self",
+                                "stack": 2,
+                                "turn": 0,
+                                "activeRound": 1
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 8,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Singularity,stack)/IF(VALUE_0>1):buff(Target,Sinking,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Ultima,stack)/IF(VALUE_0>1):buff(Target,Combustion,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 8,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Singularity,stack)/IF(VALUE_0>1):buff(Target,Sinking,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Ultima,stack)/IF(VALUE_0>1):buff(Target,Combustion,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 8,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Singularity,stack)/IF(VALUE_0>1):buff(Target,Sinking,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Ultima,stack)/IF(VALUE_0>1):buff(Target,Combustion,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 8,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Singularity,stack)/IF(VALUE_0>1):buff(Target,Sinking,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "Modular/TIMING:OSA(None,None)/VALUE_0:getbuff(Self,Ultima,stack)/IF(VALUE_0>1):buff(Target,Combustion,2,2,0)"
+                                },
+                                {
+                                    "scriptName": "CriticalDmgUpByJsonValue",
+                                    "value": 1
+                                },
+                                {
+                                    "scriptName": "VibrationExplosionOnSuccessCriticalAttackAndLoseTargetVibrationTurn1",
+                                    "value": 4
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888818,
+            "skillTier": 1,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "AMBER",
+                    "atkType": "SLASH",
+                    "defType": "COUNTER",
+                    "skillMotion": "S4",
+                    "viewType": "BATTLE",
+                    "targetNum": 1,
+                    "range": 0,
+                    "defaultValue": 12,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Singularity",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 1,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Ultima",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 2,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnSTViaSumOfTwoBuffStackDivide_Vibration_Laceration",
+                            "buffData": {
+                                "buffOwner": "Target",
+                                "stack": 4,
+                                "turn": 0,
+                                "value": 2,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnWinDuel",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 4,
+                                "turn": 0,
+                                "activeRound": 1
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 2,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 2,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888819,
+            "skillTier": 1,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "CRIMSON",
+                    "atkType": "PENETRATE",
+                    "defType": "ATTACK",
+                    "skillMotion": "S5",
+                    "viewType": "BATTLE",
+                    "targetNum": 3,
+                    "range": 0,
+                    "defaultValue": 8,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Singularity",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 1,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Ultima",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 2,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnSTViaSumOfTwoBuffStackDivide_Vibration_Laceration",
+                            "buffData": {
+                                "buffOwner": "Target",
+                                "stack": 4,
+                                "turn": 0,
+                                "value": 2,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "AttackUp",
+                                "target": "Self",
+                                "stack": 2,
+                                "turn": 0,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 4,
+                                "turn": 0,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnWinDuel",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 4,
+                                "turn": 4,
+                                "activeRound": 0
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888820,
+            "skillTier": 2,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": false,
+                    "canChangeTarget": true,
+                    "attributeType": "INDIGO",
+                    "atkType": "HIT",
+                    "defType": "ATTACK",
+                    "skillMotion": "S6",
+                    "viewType": "ENCOUNTER",
+                    "targetNum": 1,
+                    "range": 0,
+                    "defaultValue": 8,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Singularity",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 1,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Ultima",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 2,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 2
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnSTViaSumOfTwoBuffStackDivide_Vibration_Laceration",
+                            "buffData": {
+                                "buffOwner": "Target",
+                                "stack": 4,
+                                "turn": 0,
+                                "value": 2,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "AttackUp",
+                                "target": "Self",
+                                "stack": 2,
+                                "turn": 0,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 4,
+                                "turn": 0,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnWinDuel",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 4,
+                                "turn": 4,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "ReuseOnKillOrBreakTargetToRandomTarget"
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888821,
+            "skillTier": 3,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "CRIMSON",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S7",
+                    "viewType": "ENCOUNTER",
+                    "targetNum": 5,
+                    "range": 8,
+                    "arearange": 1.5,
+                    "specialDuelIndex": 3,
+                    "defaultValue": 21,
+                    "skillLevelCorrection": 8,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Singularity",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 1,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "Ultima",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 2,
+                                "activeRound": 0,
+                                "limit": 1
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "stack": 25,
+                                "turn": 0,
+                                "value": 5
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 0,
+                                "turn": 5,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnWinDuel",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 5,
+                                "turn": 0,
+                                "activeRound": 0
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 4,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "VibrationExplosionOnSuccessCriticalAttackAndLoseTargetVibrationTurn1",
+                                    "value": 2
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

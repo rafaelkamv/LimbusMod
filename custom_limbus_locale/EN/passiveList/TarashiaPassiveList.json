@@ -1,0 +1,30 @@
+{
+    "7777774": {
+        "a": 0,
+        "id": "7777774",
+        "name": "The Emperor [皇帝]",
+        "desc": "Upon entering the Encounter for the first time, gain 0 [Ultima] and 0 [Singularity]\n\n- Turn Start: Inflict [UltimaMark] on a random enemy, if the targeted random enemy has less than 25% HP left, inflict [UltimaDeathmark] instead",
+        "summary": ""
+    },
+    "7777775": {
+        "a": 0,
+        "id": "7777775",
+        "name": "Ultima [究極の]",
+        "desc": "Gain the following effects based on [Ultima] on self\n- Base Skills deal +5% damage for every stack (max 30%)\n- 1+ Stack: Clash Power +2\n- 2+ Stacks: Base Skills inflict additional 2 [Combustion] and [Combustion] Count\n- 3+ Stacks: Replaces the leftmost bottom Slot's Skill 1 with \"Divine Armament\" (once per turn)\n- 4+ Stacks: After using Skill 2, use \"Temporal Madness\" on the Lowest HP Enemy\n- 5+ Stacks: Base Skills deal an additional +100% damage\n- At 6 Stacls, a powerful Skill becomes available",
+        "summary": ""
+    },
+    "7777776": {
+        "a": 0,
+        "id": "7777776",
+        "name": "Manipulator of Odds",
+        "desc": "On Tails Hit, the next coin gain +3 Coin Power\nAdditionally, on [DefeatDuel] gain 3 [Enhancement] next turn (once per turn)",
+        "summary": ""
+    },
+    "7777777": {
+        "a": 0,
+        "id": "7777777",
+        "name": "Sacred Armament",
+        "desc": "All Base Skills deal +50% more damage\n- At 1+ [Singularity], Clash Power +1\n- At 2+ [Singularity], Base Skill inflict additional 2 [Sinking] and [Sinking] Count\n- At 3 [Singularity], Deal +150% additional damage",
+        "summary": ""
+    }
+}

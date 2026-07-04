@@ -1,0 +1,122 @@
+{
+    "list": [
+        {
+            "id": 9999992,
+            "appearance": "11111_Outis_BarberAppearance",
+            "characterId": "4",
+            "panicType": 9999,
+            "season": 8000,
+            "isPlusCoinUnit": true,
+            "additionalAttachment": "LIMITED",
+            "promotionId": 0,
+            "unitKeywordList": [
+                "SMALL",
+                "HIDDEN_KEYWORD"
+            ],
+            "associationList": [],
+            "skillKeywordList": [
+                "Laceration",
+                "Breath"
+            ],
+            "defenseSkillIDList": [
+                8888884
+            ],
+            "panicSkillOnErosion": 1000104,
+            "slotWeightConditionList": [
+                "Default1"
+            ],
+            "rank": 3,
+            "hp": {
+                "defaultStat": 90,
+                "incrementByLevel": 2.8
+            },
+            "defCorrection": -4,
+            "minSpeedList": [
+                4,
+                4,
+                4,
+                4
+            ],
+            "maxSpeedList": [
+                7,
+                7,
+                9,
+                9
+            ],
+            "uniqueAttribute": "SCARLET",
+            "mentalConditionInfo": {
+                "add": [
+                    {
+                        "level": 1,
+                        "conditionIDList": [
+                            {
+                                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+                            },
+                            {
+                                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+                            },
+                            {
+                                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+                            }
+                        ]
+                    }
+                ],
+                "min": [
+                    {
+                        "level": 1,
+                        "conditionIDList": [
+                            {
+                                "conditionID": "OnDieAllyAsLevelRatio10"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "breakSection": {
+                "sectionList": []
+            },
+            "resistInfo": {
+                "atkResistList": [
+                    {
+                        "type": "SLASH",
+                        "value": 0.5
+                    },
+                    {
+                        "type": "PENETRATE",
+                        "value": 1
+                    },
+                    {
+                        "type": "HIT",
+                        "value": 1.25
+                    }
+                ]
+            },
+            "attributeList": [
+                {
+                    "skillId": 8888888,
+                    "number": 3
+                },
+                {
+                    "skillId": 8888889,
+                    "number": 2
+                },
+                {
+                    "skillId": 88888810,
+                    "number": 1
+                },
+                {
+                    "skillId": 88888812,
+                    "number": 0
+                },
+                {
+                    "skillId": 88888813,
+                    "number": 0
+                },
+                {
+                    "skillId": 88888814,
+                    "number": 0
+                }
+            ]
+        }
+    ]
+}

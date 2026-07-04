@@ -1,0 +1,871 @@
+{
+    "list": [
+        {
+            "id": 8888881,
+            "skillTier": 1,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "INDIGO",
+                    "atkType": "PENETRATE",
+                    "defType": "ATTACK",
+                    "skillMotion": "S1",
+                    "viewType": "BATTLE",
+                    "targetNum": 1,
+                    "range": 6.5,
+                    "defaultValue": 8,
+                    "skillLevelCorrection": 5,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "CoinScaleAdderOnStartTurnViaBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 2
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "turnLimit": 1,
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "target": "Self",
+                                "stack": 0,
+                                "turn": 2,
+                                "activeRound": 1
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Breath",
+                                        "target": "Self",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Breath",
+                                        "target": "Self",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "DefenseDown",
+                                        "target": "Target",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1,
+                                        "maxStack": 2
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnKill",
+                                    "buffData": {
+                                        "buffKeyword": "AttackUp",
+                                        "target": "Self",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1,
+                                        "maxStack": 2
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 8888882,
+            "skillTier": 2,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "AZURE",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S2",
+                    "viewType": "BATTLE",
+                    "targetNum": 1,
+                    "range": 6.5,
+                    "defaultValue": 10,
+                    "skillLevelCorrection": 5,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 0,
+                                "turn": 3,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "CoinScaleAdderOnStartTurnViaBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 2,
+                                "maxStack": 1
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaBuffCheckDevideByStackWithLimit2",
+                            "buffData": {
+                                "buffKeyword": "Sinking",
+                                "buffOwner": "Target",
+                                "stack": 6,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 1
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Breath",
+                                        "target": "Self",
+                                        "stack": 3,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "SoulMark",
+                                        "target": "Target",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveSlashDmgOSACByRatioViaBuffDiv",
+                                    "buffData": {
+                                        "buffKeyword": "SoulFracture",
+                                        "buffOwner": "Self",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "value": 0.02
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 8888883,
+            "skillTier": 3,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "AZURE",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S3",
+                    "viewType": "ENCOUNTER",
+                    "targetNum": 1,
+                    "range": 6.5,
+                    "defaultValue": 12,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheckDevideByStackWithLimit5",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "stack": 5,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 1,
+                                "limit": 5
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnSTViaSumOfTwoBuffStackDivide_Sinking_Laceration",
+                            "buffData": {
+                                "buffOwner": "Target",
+                                "stack": 6,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 1,
+                                "limit": 5
+                            }
+                        },
+                        {
+                            "scriptName": "AttackDmgUpOnUseViaBuffCheckDivideByStack",
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "target": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 0.05
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 5,
+                                "turn": 0,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "TagetNumAdderOnUseDivideByBuff",
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "target": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 1,
+                                "maxStack": 2
+                            }
+                        },
+                        {
+                            "scriptName": "AttackDmgMultiplierOnUseDivideByLessThenTargetNum_1",
+                            "value": 0.3
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 12,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "CriticalDmgUpByJsonValue",
+                                    "value": 1
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 3,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 3,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "ForceToActivateBuffOSACritical",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "SinkingSurge",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveSlashDmgOSACByRatioViaBuffDiv",
+                                    "buffData": {
+                                        "buffKeyword": "SoulFracture",
+                                        "buffOwner": "Self",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "value": 0.02
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 8888884,
+            "skillTier": 1,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "canTeamKill": false,
+                    "canDuel": false,
+                    "canChangeTarget": true,
+                    "attributeType": "INDIGO",
+                    "atkType": "NONE",
+                    "defType": "EVADE",
+                    "skillMotion": "Default",
+                    "viewType": "BATTLE",
+                    "parryingCloseType": "NEAR",
+                    "targetNum": 1,
+                    "defaultValue": 6,
+                    "skillLevelCorrection": 2,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "GiveBuffOnBattleStart",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 0,
+                                "turn": 3,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "CoinScaleAdderOnStartTurnViaBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 2
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnSucceedEvade",
+                            "turnLimit": 3,
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "limit": 3
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 12,
+                            "abilityScriptList": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 8888885,
+            "skillTier": 1,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "attributeType": "INDIGO",
+                    "atkType": "PENETRATE",
+                    "defType": "ATTACK",
+                    "skillTargetType": "FRONT",
+                    "targetNum": 1,
+                    "mpUsage": 0,
+                    "skillLevelCorrection": 5,
+                    "defaultValue": 12,
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "skillMotion": "S4",
+                    "viewType": "ENCOUNTER",
+                    "parryingCloseType": "NEAR",
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "IgnoreDefenseSkill"
+                        },
+                        {
+                            "scriptName": "AttackDmgUpOnUseViaBuffCheckDivideByStack",
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "target": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "value": 0.05,
+                                "maxStack": 1
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "turnLimit": 1,
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "target": "Self",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 1
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "color": "GREY",
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 2,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "UnBrokenCoinOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Breath",
+                                        "target": "Self",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "UnBrokenCoinOnSucceedAttack",
+                                    "turnLimit": 4,
+                                    "buffData": {
+                                        "buffKeyword": "AttackUp",
+                                        "target": "Self",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 8888886,
+            "skillTier": 2,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "attributeType": "AZURE",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillTargetType": "FRONT",
+                    "targetNum": 3,
+                    "mpUsage": 0,
+                    "skillLevelCorrection": 6,
+                    "defaultValue": 12,
+                    "canTeamKill": false,
+                    "canDuel": false,
+                    "canChangeTarget": true,
+                    "skillMotion": "S5",
+                    "viewType": "ENCOUNTER",
+                    "parryingCloseType": "NEAR",
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "AttackDmgUpOnUseViaBuffCheckDivideByStack",
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "target": "Self",
+                                "stack": 2,
+                                "turn": 0,
+                                "value": 1,
+                                "maxStack": 1
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 0,
+                                "turn": 2,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "SoulMark",
+                                "target": "Target",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 0
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "CriticalDmgUpByJsonValue",
+                                    "value": 0.25
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "CriticalOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "CriticalDmgUpByJsonValue",
+                                    "value": 0.5
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "ForceToActivateBuffOSACritical",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 8888887,
+            "skillTier": 3,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "attributeType": "AZURE",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillTargetType": "FRONT",
+                    "targetNum": 9,
+                    "mpUsage": 0,
+                    "skillLevelCorrection": 6,
+                    "defaultValue": 16,
+                    "canTeamKill": false,
+                    "canDuel": false,
+                    "canChangeTarget": true,
+                    "skillMotion": "S6",
+                    "viewType": "ENCOUNTER",
+                    "parryingCloseType": "NEAR",
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "IgnoreDefenseSkill"
+                        },
+                        {
+                            "scriptName": "CannotReusedSkill"
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheckDevideByStackWithLimit5",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 5,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 1,
+                                "limit": 5
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerAdderOnSTViaSumOfTwoBuffStackDivide_Sinking_Laceration",
+                            "buffData": {
+                                "buffOwner": "Target",
+                                "stack": 6,
+                                "turn": 0,
+                                "value": 1,
+                                "limit": 5
+                            }
+                        },
+                        {
+                            "scriptName": "AttackDmgUpOnUseViaBuffCheckDivideByStack",
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "stack": 1,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "AttackDmgMultiplierOnUseDivideByLessThenTargetNum_1",
+                            "value": 0.1
+                        },
+                        {
+                            "scriptName": "OverwriteToSuperCoinViaBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "SoulFracture",
+                                "buffOwner": "Self",
+                                "stack": 1,
+                                "turn": 0
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 8,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "CriticalDmgUpByJsonValue",
+                                    "value": 1.25
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 5,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "ForceToActivateBuffOSACritical",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "ForceToActivateBuffOSACritical",
+                                    "buffData": {
+                                        "buffKeyword": "Sinking",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "ForceToActivateBuffOSACritical",
+                                    "buffData": {
+                                        "buffKeyword": "Vibration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "ForceToActivateBuffOSACritical",
+                                    "buffData": {
+                                        "buffKeyword": "Burst",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "ForceToActivateBuffOSACritical",
+                                    "buffData": {
+                                        "buffKeyword": "Combustion",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveSlashDmgOSACByRatioViaBuffDiv",
+                                    "buffData": {
+                                        "buffKeyword": "SoulMark",
+                                        "target": "Target",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "value": 0.05
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "list": [
+        {
+            "id": 7777774,
+            "attributeStockCondition": [],
+            "requireIDList": [
+                "Modular/TIMING:RoundStart/buff(RandomEnemy,UltimaMark,1,0,0)/IF(Ggetbuff{LowestHPEnemy-UltimaMark-stack}=0):buff(LowestHPEnemy,UltimaMark,-1,0,0):buff(LowestHPEnemy,UltimaDeathmark,1,0,0)"
+            ]
+        },
+        {
+            "id": 7777775,
+            "attributeStockCondition": [],
+            "requireIDList": [
+                ""
+            ]
+        },
+        {
+            "id": 7777776,
+            "attributeStockCondition": [],
+            "requireIDList": [
+                "Modular/TIMING:OnSucceedAttack(Tail,None,)/scale(3)",
+                "Modular/TIMING:DefeatDuel/getbuff(Self,Enhancement,3,0,1)"
+            ]
+        },
+        {
+            "id": 7777777,
+            "attributeStockCondition": [],
+            "requireIDList": [
+                ""
+            ]
+        }
+    ]
+}

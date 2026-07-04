@@ -1,0 +1,26 @@
+{
+    "Ultima": {
+        "id": "Ultima",
+        "name": "Ultima",
+        "desc": "- Max Stack: 6\n- Base Skills deal +(15 +(Stack x 10))% damage\n- can gain up to 2 stacks per turn",
+        "flavor": "A Form of absolute perfection while also imperfect, not even The Head could match it."
+    },
+    "Singularity": {
+        "id": "Singularity",
+        "name": "Singularity",
+        "desc": "- Max Stack: 3\n- Gain 1 Stack for every Skill 3 used",
+        "flavor": "A very potent substance... If only there's a way to use it effectively..."
+    },
+    "UltimaMark": {
+        "id": "Ultima Mark",
+        "name": "Ultima Mark",
+        "desc": "- Max Stack: 1\n- Clash Power -1\n- Expires at Turn End",
+        "flavor": ""
+    },
+    "UltimaDeathmark": {
+        "id": "UltimaDeathmark",
+        "name": "Ultima Deathmark",
+        "desc": "- Max Stack: 1\n- Clash Power -1\n- Take +50% more damage\n- Expires at Turn End",
+        "flavor": "Heh, Get Out!"
+    }
+}

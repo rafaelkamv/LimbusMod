@@ -1,0 +1,23 @@
+{
+    "7777771": {
+        "a": 0,
+        "id": "7777771",
+        "name": "Divinity (神)",
+        "desc": "Upon entering the Encounter for the first time, gain [Divinity]\n- Turn End: If this unit's health reaches 50%, remove this unit's first Stagger Threshold, recover from Stagger and heal for 15% of Maximum HP",
+        "summary": ""
+    },
+    "7777772": {
+        "a": 0,
+        "id": "7777772",
+        "name": "Empress' Blessing",
+        "desc": "Aurelia has the blessing of the Empress allowing her to obtain [SoulFracture] and inflict [SoulMark] to enemies\n\n- At 1+ [SoulFracture] gain Clash Power +2 in a Clash\n- At 2 [SoulFracture] inflict 2 more [Laceration] and [Sinking] and gain +4 Final Power\n- Take -10% damage from Unopposed Attacks and [SuperCoin]",
+        "summary": ""
+    },
+    "7777773": {
+        "a": 0,
+        "id": "7777773",
+        "name": "Heaven Slaying Sword",
+        "desc": "- If the target has [SoulMark] deal +20% more damage\n- If the target has [Laceration] deal +5% more damage\n- If the target has [Sinking] deal +5% more damage\n\nEvery Turn apply 1 [Breath] and [Breath] Count to all allies",
+        "summary": "A Divine Aura given by the Skyward Empress herself"
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "SoulFracture": {
+        "id": "SoulFracture",
+        "name": "Soul Fracture",
+        "desc": "- Max Stack: 2\n- Take 2% more damage from Unopposed Attacks or [SuperCoin]\n- Deal 10% less damage on Critical Hit",
+        "flavor": "A fracture in the soul. Grants the bearer a fragment of the power of the soul that was fractured."
+    },
+    "SoulMark": {
+        "id": "SoulMark",
+        "name": "Soul Mark",
+        "desc": "- Max Stack: 1\n- +1 [Sinking] for every applied [Sinking]",
+        "flavor": "The soul marked for destruction. The bearer of this mark has increased vulnerability is more susceptible to [Sinking] effects."
+    },
+    "Divinity": {
+        "id": "Divinity",
+        "name": "Divinity (神)",
+        "desc": "- Min & Max Speed +2\n- Offense Level +2, Defense Level -2\n- Take -20% damage from Unopposed Attack and Unbreakable Coins\n- Deal +10% more damage on Critical Hit",
+        "flavor": "A Divine Aura given by the Skyward Empress herself"
+    }
+}

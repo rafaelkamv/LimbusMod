@@ -1,0 +1,922 @@
+{
+    "list": [
+        {
+            "id": 8888888,
+            "skillTier": 1,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "INDIGO",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S1",
+                    "viewType": "BATTLE",
+                    "targetNum": 1,
+                    "range": 0,
+                    "defaultValue": 6,
+                    "skillLevelCorrection": 4,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "Modular/TIMING:RoundStart/IF(Ggetbuff{Self-SewOneSeams-stack}>0):insertskill(88888812,getskillskillslot{Self})"
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:BeforeUse/IF(Ggetbuff{Self-SewOneSeams-stack}<1):changeskill(8888888)"
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 0,
+                                "turn": 3,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "SewOneSeams",
+                                "target": "Self",
+                                "stack": 10,
+                                "turn": 0,
+                                "activeRound": 1
+                            }
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:WhenUse/IF(Ggetbuff{Self-Breath-stack}>5):buff(Self,Breath,0,1,0)"
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Breath",
+                                        "target": "Self",
+                                        "stack": 3,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Agility",
+                                        "target": "Self",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 8888889,
+            "skillTier": 2,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "INDIGO",
+                    "atkType": "PENETRATE",
+                    "defType": "ATTACK",
+                    "skillMotion": "S2",
+                    "viewType": "BATTLE",
+                    "targetNum": 1,
+                    "range": 0,
+                    "defaultValue": 8,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "Modular/TIMING:RoundStart/IF(Ggetbuff{Self-SewOneSeams-stack}>2):insertskill(88888813,getskillskillslot{Self})"
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:BeforeUse/IF(Ggetbuff{Self-SewOneSeams-stack}<3):changeskill(8888889)"
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 0,
+                                "turn": 2,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:WhenUse/IF(Ggetbuff{Self-Breath-stack}>5):scale(1,ADD)"
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Breath",
+                                        "target": "Self",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Agility",
+                                        "target": "Self",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888810,
+            "skillTier": 3,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "SCARLET",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S3",
+                    "viewType": "ENCOUNTER",
+                    "targetNum": 1,
+                    "range": 0,
+                    "defaultValue": 12,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "Modular/TIMING:RoundStart/IF(Ggetbuff{Self-SewOneSeams-stack}>4):insertskill(88888814,getskillskillslot{Self})"
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:BeforeUse/IF(Ggetbuff{Self-SewOneSeams-stack}<5):changeskill(88888810)"
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:WhenUse/IF(Ggetbuff{Self-Breath-stack}>7):scale(2,ADD)"
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 0,
+                                "turn": 4,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:WhenUse/VALUE_0:bufcheck(Target, Laceration,stack/VALUE_1:math(VALUE_0*5)/IF(VALUE_1>49):dmgmult(50)/IF(VALUE_1<50):dmgmult(VALUE_1)"
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 2,
+                            "color": "GREY",
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 4,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 2,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Agility",
+                                        "target": "Self",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 2,
+                            "color": "GREY",
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Breath",
+                                        "target": "Self",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Binding",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 2,
+                            "color": "GREY",
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Agility",
+                                        "target": "Self",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Binding",
+                                        "target": "Target",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 2,
+                            "color": "GREY",
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 3,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 3,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "ForceToActivateBuffOSACritical",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888811,
+            "skillTier": 1,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "INDIGO",
+                    "defType": "EVADE",
+                    "skillMotion": "Default",
+                    "viewType": "BATTLE",
+                    "targetNum": 1,
+                    "range": 0,
+                    "defaultValue": 8,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 0,
+                                "turn": 2,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:WhenUse/IF(Ggetbuff{Self-Breath-stack}>5):scale(1,ADD)"
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 3,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Binding",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888812,
+            "skillTier": 1,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "SCARLET",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S1",
+                    "viewType": "ENCOUNTER",
+                    "targetNum": 2,
+                    "range": 0,
+                    "defaultValue": 8,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "Modular/TIMING:BeforeUse/IF(Ggetbuff{Self-SewOneSeams-stack}<1):changeskill(88888810)"
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderSelfViaBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Laceration",
+                                "target": "",
+                                "buffOwner": "Target",
+                                "stack": 10,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 1,
+                                "limit": 2
+                            }
+                        },
+                        {
+                            "scriptName": "Modular/TIMING:WhenUse/IF(Ggetbuff{Target-CutOneThreads-stack}=1):base(1)"
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 3,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSuccessCriticalAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Binding",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 1
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888813,
+            "skillTier": 2,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "SCARLET",
+                    "atkType": "PENETRATE",
+                    "defType": "ATTACK",
+                    "skillMotion": "S2",
+                    "viewType": "ENCOUNTER",
+                    "targetNum": 3,
+                    "range": 0,
+                    "defaultValue": 10,
+                    "skillLevelCorrection": 6,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "Modular/TIMING:BeforeUse/IF(Ggetbuff{Self-SewOneSeams-stack}<3):changeskill(8888889)"
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderSelfViaBuffCheck",
+                            "buffData": {
+                                "buffKeyword": "Laceration",
+                                "target": "Self",
+                                "buffOwner": "Target",
+                                "stack": 10,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 1,
+                                "limit": 3
+                            }
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheckDevideByStackWithLimit4",
+                            "buffData": {
+                                "buffKeyword": "Laceration",
+                                "target": "Self",
+                                "buffOwner": "Target",
+                                "stack": 20,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 1,
+                                "limit": 4
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "color": "GREY",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:WhenUse/VALUE_0:bufcheck(Target, Laceration,stack/VALUE_1:math(VALUE_0*2.5)/IF(VALUE_1>24):dmgmult(25)/IF(VALUE_1<25):dmgmult(VALUE_1)"
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "ForceToActivateBuffOSACritical",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "color": "GREY",
+                            "scale": 4,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "Modular/TIMING:WhenUse/VALUE_0:bufcheck(Target, Laceration,stack/VALUE_1:math(VALUE_0*2.5)/IF(VALUE_1>49):dmgmult(50)/IF(VALUE_1<50):dmgmult(VALUE_1)"
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 2,
+                                        "turn": 0,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 2,
+                                        "activeRound": 0
+                                    }
+                                },
+                                {
+                                    "scriptName": "GiveBuffOnSucceedAttack",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "target": "Target",
+                                        "stack": 0,
+                                        "turn": 1,
+                                        "activeRound": 0
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 88888814,
+            "skillTier": 3,
+            "requireIDList": [],
+            "skillData": [
+                {
+                    "skillTargetType": "FRONT",
+                    "canTeamKill": false,
+                    "canDuel": true,
+                    "canChangeTarget": true,
+                    "attributeType": "CRIMSON",
+                    "atkType": "SLASH",
+                    "defType": "ATTACK",
+                    "skillMotion": "S3",
+                    "viewType": "ENCOUNTER",
+                    "targetNum": 5,
+                    "range": 0,
+                    "defaultValue": 8,
+                    "skillLevelCorrection": 6,
+                    "isRandomAreaAttack": true,
+                    "arearange": 10,
+                    "parryingCloseType": "NEAR",
+                    "specialDuelIndex": 5,
+                    "abilityScriptList": [
+                        {
+                            "scriptName": "Modular/TIMING:BeforeUse/IF(Ggetbuff{Self-SewOneSeams-stack}<5):changeskill(88888810)"
+                        },
+                        {
+                            "scriptName": "DealRandomTargetAmongTargetsMTFirst"
+                        },
+                        {
+                            "scriptName": "OverwriteToSuperCoinOnBattleStart"
+                        },
+                        {
+                            "scriptName": "ParryingPowerResultAdderOnStartTurnSelf_adder3"
+                        },
+                        {
+                            "scriptName": "SkillPowerResultAdderViaOnUseBuffCheckDevideByStackWithLimit4",
+                            "buffData": {
+                                "buffKeyword": "Laceration",
+                                "target": "Self",
+                                "buffOwner": "Target",
+                                "stack": 10,
+                                "turn": 0,
+                                "activeRound": 0,
+                                "value": 1,
+                                "limit": 4
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffOnUse",
+                            "buffData": {
+                                "buffKeyword": "Breath",
+                                "target": "Self",
+                                "stack": 4,
+                                "turn": 4,
+                                "activeRound": 0
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffToAllAttackedTargetsOnEndAttack",
+                            "buffData": {
+                                "buffKeyword": "Binding",
+                                "target": "Custom",
+                                "stack": 3,
+                                "turn": 0,
+                                "activeRound": 1
+                            }
+                        },
+                        {
+                            "scriptName": "GiveBuffToAllAttackedTargetsOnEndAttack",
+                            "buffData": {
+                                "buffKeyword": "Vulnerable",
+                                "target": "Custom",
+                                "stack": 3,
+                                "turn": 0,
+                                "activeRound": 1
+                            }
+                        }
+                    ],
+                    "coinList": [
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": []
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": []
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": []
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": []
+                        },
+                        {
+                            "operatorType": "ADD",
+                            "scale": 3,
+                            "abilityScriptList": [
+                                {
+                                    "scriptName": "GiveSlashDmgOSACByRatioViaBuffDiv",
+                                    "buffData": {
+                                        "buffKeyword": "Laceration",
+                                        "buffOwner": "Target",
+                                        "target": "Custom",
+                                        "stack": 1,
+                                        "turn": 0,
+                                        "value": 0.01
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

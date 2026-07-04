@@ -1,0 +1,247 @@
+{
+    "88888815": {
+        "id": "88888815",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "At 3+ [Ultima], Replaces the leftmost bottom Slot's Skill 1 to \"Divine Armament\" (once per turn)\n[WhenUse] At 6+ [Breath], Final Power +2\n[WhenUse] Coin Power +2 for every 6([Laceration] + [Sinking]) on target (max 2)\n[WinDuel] Gain 4 [Breath] and [Breath] Count",
+                "name": "Singularity Slash",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Laceration]\n[OnSucceedAttack] Inflict 4 [Sinking]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count\n[OnSucceedAttack] Inflict +2 [Sinking] Count\n[CriticalOnSucceedAttack] Gain 1 [AttackUp] next turn (max 2 per turn)"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888816": {
+        "id": "88888816",
+        "levelList": [
+            {
+                "level": 2,
+                "desc": "After using this Skill for the first time this turn, use \"Temporal Madness\" on a random target marked with [UltimaMark] or [UltimaDeathmark] (prioritize targets with [UltimaDeathmark])\n[WhenUse] At 6+ [Breath], Final Power +2\n[WhenUse] Coin Power +2 for every 6([Laceration] + [Sinking]) on target (max 2)\n[WhenUse] Gain 4 [Breath] and [Breath] Count",
+                "name": "Singularity Rush",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Laceration]\n[OnSucceedAttack] Inflict 4 [Vibration]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 2 [Laceration] and [Laceration] Count\n[OnSucceedAttack] Inflict 2 [Vibration] and [Vibration] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[CriticalOnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888817": {
+        "id": "88888817",
+        "levelList": [
+            {
+                "level": 3,
+                "desc": "Turn Start: At 6 [Ultima], replace this Skill with Skill 3-2 (once per turn)\n- Prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard\n- [BeforeUse] At less than 6 [Ultima], use as a Skill 3\n[WhenUse] At 6+ [Breath], Final Power +4\n[WhenUse] Coin Power +2 for every 6 [Laceration] on target (max 2)\n[WhenUse] Coin Power +2 for every 6 [Sinking] on target (max 2)\n[WhenUse] Coin Power +2 for every 6 [Vibration] on target (max 2)\n[WhenUse] Gain 5 [Breath] and [Breath] Count\n[EndSkill] Gain 1 [Singularity] next turn (once per turn)",
+                "name": "Defy The Odds",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Combustion]\n[OnSucceedAttack] Inflict +4 [Combustion] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Vibration]\n[OnSucceedAttack] Inflict +4 [Vibration] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Sinking]\n[OnSucceedAttack] Inflict +4 [Sinking] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "Deal +100% damage on Critical Hit\n[OnSucceedAttack] Trigger 4 [VibrationExplosion]; then, reduce target's [Vibration] Count by 4"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888818": {
+        "id": "88888818",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[DuelCounter]\n[WhenUse] At 6+ [Breath], Final Power +2\n[WhenUse] Coin Power +2 for every 4 ([Laceration] + [Vibration]) on target (max 2)\n[WinDuel] Gain 4 [Breath]",
+                "name": "Get Out.",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Vibration]\n[OnSucceedAttack] Inflict 4 [Combustion]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict +2 [Vibration] Count\n[OnSucceedAttack] Inflict +2 [Combustion] Count"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888819": {
+        "id": "88888819",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[WhenUse] At 6+ [Breath], Final Power +2\n[WhenUse] Gain 2 [AttackUp]\n[WhenUse] Gain 4 [Breath]\n[WinDuel] Gain 4 [Breath] and [Breath] Count",
+                "name": "Divine Armament",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Combustion]\n[OnSucceedAttack] Inflict +4 [Combustion] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Sinking]\n[OnSucceedAttack] Inflict +4 [Sinking] Count"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888820": {
+        "id": "88888820",
+        "levelList": [
+            {
+                "level": 2,
+                "desc": "[CantDuel]\n[WhenUse] At 6+ [Breath], Final Power +2\n[WhenUse] Coin Power +2 for every 6 ([Laceration] + [Vibration]) on target (max 2)\n[WhenUse] Gain 4 [Breath] and [Breath] Count\nIf the target is Killed or Staggered, Reuse this skill on a random target",
+                "name": "Temporal Madness",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Vibration]\n[OnSucceedAttack] Inflict +4 [Vibration] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Combustion]\n[OnSucceedAttack] Inflict +4 [Combustion] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Sinking]\n[OnSucceedAttack] Inflict +4 [Sinking] Count"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "88888821": {
+        "id": "88888821",
+        "levelList": [
+            {
+                "level": 3,
+                "desc": "[WhenUse] At 25+ [Breath], Final Power +5\n[WhenUse] Gain +5 [Breath] Count\n[WinDuel] Gain 5 [Breath]\n[EndSkill] Reset [Ultima] Stacks to 0",
+                "name": "True Singularity Rush",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Vibration] and [Vibration] Count\n[OnSucceedAttack] Inflict 4 [Combustion] and [Combustion] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Vibration] and [Vibration] Count\n[OnSucceedAttack] Inflict 4 [Combustion] and [Combustion] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Vibration] and [Vibration] Count\n[OnSucceedAttack] Inflict 4 [Combustion] and [Combustion] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Vibration] and [Vibration] Count\n[OnSucceedAttack] Inflict 4 [Combustion] and [Combustion] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 4 [Combustion] and [Combustion] Count \n[OnSucceedAttack] Trigger 2 [VibrationExplosion]; then, reduce target's [Vibration] Count by 2"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

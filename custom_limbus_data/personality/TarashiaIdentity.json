@@ -1,0 +1,141 @@
+{
+    "list": [
+        {
+            "id": 9999993,
+            "appearance": "10916_Rodion_Thumb_FatherAppearance",
+            "characterId": "2",
+            "panicType": 9999,
+            "season": 8000,
+            "isPlusCoinUnit": true,
+            "additionalAttachment": "LIMITED",
+            "promotionId": 0,
+            "unitKeywordList": [
+                "SMALL",
+                "HIDDEN_KEYWORD",
+                "TheEmperor"
+            ],
+            "associationList": [],
+            "skillKeywordList": [
+                "Combustion",
+                "Laceration",
+                "Vibration",
+                "Sinking",
+                "Breath"
+            ],
+            "defenseSkillIDList": [
+                88888818
+            ],
+            "panicSkillOnErosion": 1000104,
+            "slotWeightConditionList": [
+                "Default1"
+            ],
+            "initBuffList": [
+                {
+                    "level": 4,
+                    "list": [
+                        {
+                            "buff": "Ultima",
+                            "stack": 0
+                        },
+                        {
+                            "buff": "Singularity",
+                            "stack": 0
+                        }
+                    ]
+                }
+            ],
+            "rank": 3,
+            "hp": {
+                "defaultStat": 5640,
+                "incrementByLevel": 0
+            },
+            "defCorrection": 98,
+            "minSpeedList": [
+                5,
+                5,
+                5,
+                5
+            ],
+            "maxSpeedList": [
+                11,
+                11,
+                11,
+                11
+            ],
+            "uniqueAttribute": "CRIMSON",
+            "mentalConditionInfo": {
+                "add": [
+                    {
+                        "level": 1,
+                        "conditionIDList": [
+                            {
+                                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+                            },
+                            {
+                                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+                            },
+                            {
+                                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+                            }
+                        ]
+                    }
+                ],
+                "min": [
+                    {
+                        "level": 1,
+                        "conditionIDList": [
+                            {
+                                "conditionID": "OnDieAllyAsLevelRatio10"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "breakSection": {
+                "sectionList": []
+            },
+            "resistInfo": {
+                "atkResistList": [
+                    {
+                        "type": "SLASH",
+                        "value": 0.25
+                    },
+                    {
+                        "type": "PENETRATE",
+                        "value": 0.25
+                    },
+                    {
+                        "type": "HIT",
+                        "value": 0.25
+                    }
+                ]
+            },
+            "attributeList": [
+                {
+                    "skillId": 88888815,
+                    "number": 3
+                },
+                {
+                    "skillId": 88888816,
+                    "number": 2
+                },
+                {
+                    "skillId": 88888817,
+                    "number": 1
+                },
+                {
+                    "skillId": 88888819,
+                    "number": 0
+                },
+                {
+                    "skillId": 88888820,
+                    "number": 0
+                },
+                {
+                    "skillId": 88888821,
+                    "number": 0
+                }
+            ]
+        }
+    ]
+}

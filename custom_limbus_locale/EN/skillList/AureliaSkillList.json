@@ -1,0 +1,175 @@
+{
+    "8888881": {
+        "id": "8888881",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[WhenUse] At 1+ [SoulFracture], Coin Power +2\n[WhenUse] Gain +2 [Breath] Count next turn",
+                "name": "Skystar Puncture",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Gain 1 [Breath]\n[CriticalOnSucceedAttack] Gain +1 [Breath] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 2 [Laceration]\n[CriticalOnSucceedAttack] Inflict 2 [DefenseDown] next turn (max once per enemy)\n[CriticalOnSucceedAttack] Gain 1 [AttackUp] next turn (max 2)"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "8888882": {
+        "id": "8888882",
+        "levelList": [
+            {
+                "level": 2,
+                "desc": "[WhenUse] At 1+ [SoulFracture], Coin Power +2\n[WhenUse] Final Power +1 for every 6 [Sinking] on target (max 2)\n[WhenUse] Gain +3 [Breath] Count",
+                "name": "Sky Rend",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Gain 3 [Breath]\n[CriticalOnSucceedAttack] Inflict 1 [Sinking]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 1 [SoulMark]\n[CriticalOnSucceedAttack] Inflict 1 [Sinking] Count"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[OnSucceedAttack] Inflict 1 [Sinking]\n[CriticalOnSucceedAttack] Inflict 1 [Sinking] count\n[CriticalOnSucceedAttack] Deal Slash damage equal to ([SoulFracture] x 2)% of this Coin's final damage"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "8888883": {
+        "id": "8888883",
+        "levelList": [
+            {
+                "level": 3,
+                "desc": "[WhenUse] Final Power +1 for every 5 [Breath] on self (max 5)\n[WhenUse] Base Power +1 for every 6 ([Laceration] + [Sinking]) on the main target (max 5)\n[WhenUse] Deal 5% damage for every [SoulFracture] on self\n[WhenUse] Gain 5 [Breath]\n[WhenUse] Gain +1 Atk Weight for every [SoulFracture] on self (max 2)\n[WhenUse] Deal 30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)",
+                "name": "Empress Blade",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "Deal +100% damage on Critical Hit\n[OnSucceedAttack] Inflict 3 [Laceration]\n[OnSucceedAttack] Inflict 3 [Sinking]\n[CriticalOnSucceedAttack] Activate [Laceration] on target. Target loses 1 [Laceration] Count\n[CriticalOnSucceedAttack] Activate [SinkingSurge] on target\n[CriticalOnSucceedAttack] Deal Slash Damage Equal to (([SoulFracture] + [SoulMark]) x 4)% of this Coin's final damage"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "8888884": {
+        "id": "8888884",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[StartBattle] Gain +3 [Breath] Count (once per turn)\n[WhenUse] At 1+ [SoulFracture], Coin Power +2\n[OnSucceedEvade] Gain 1 [Breath] (3 times per turn)",
+                "name": "Seraph Tracers",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {}
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "8888885": {
+        "id": "8888885",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "This Skill does not trigger Defense Skills\n[WhenUse] At 1+ [SoulFracture], deal 5% more damage\n[WhenUse] Gain 1 [SoulFracture] (max 1 per turn)",
+                "name": "Skystar Armament",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "[SuperCoin]\n[OnSucceedAttack] Inflict 2 [Laceration]\n[WhenUse] Inflict 2 [Laceration] Count\n[UnBrokenCoinOnSucceedAttack] Gain 4 [Breath]\n[UnBrokenCoinOnSucceedAttack] Gain 2 [AttackUp] (max 4)"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "8888886": {
+        "id": "8888886",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[CantDuel]\n[WhenUse] At 2 [SoulFracture], deal 100% more damage\n[WhenUse] If the main target has [SoulMark], inflict an additional 2 [Sinking] and 1 [Sinking] Count from all this skill's Coins\n[WhenUse] Gain +2 [Breath] Count\n[BeforeAttack] Apply [SoulMark] to the highest HP enemy (Prioritize enemy without [SoulMark])",
+                "name": "Sky Shredder",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "Deal +25% damage on Critical Hit\n[OnSucceedAttack] Inflict 2 [Sinking]\n[OnSucceedAttack] Inflict 1 [Sinking] Count\n[CriticalOnSucceedAttack] Inflict 1 [Sinking]"
+                            }
+                        ]
+                    },
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "Deal +50% damage on Critical Hit\n[OnSucceedAttack] Inflict 1 [Sinking]\n[OnSucceedAttack] Inflict 1 [Sinking] Count\n[CriticalOnSucceedAttack] Activate [Sinking] on target. Target loses 1 [Sinking] Count"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "8888887": {
+        "id": "8888887",
+        "levelList": [
+            {
+                "level": 1,
+                "desc": "[CantDuel]\nThis Skill does not trigger Defense Skills, and external effects cannot trigger this Skill to be Reused\nThis Skill is considered as an Ultima Skill\n[WhenUse] Final Power +1 for every 5 [Breath] on self (max 5)\n[WhenUse] Base Power +1 for every 6 ([Laceration] + [Sinking]) on the main target (max 5)\n[WhenUse] Deal +5% damage for every [SoulFracture] on self (max 2)\n[WhenUse] Deal +10% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encountes, the Parts\n[WhenUse] At 1+ [SoulFracture] convert Coin into [SuperCoin]",
+                "name": "Skyward Seraphim",
+                "rawDesc": "",
+                "abName": "",
+                "coinlist": [
+                    {
+                        "coindescs": [
+                            {
+                                "desc": "Deal +125% damage on Critical Hit\n[OnSucceedAttack] Inflict 5 [Laceration]\n[OnSucceedAttack] Activate All Debuffs on target. Target loses 1 count on all activated Debuffs (if applicable)\n[CriticalOnSucceedAttack] Deal Slash damage equal to ([SoulMark] x 5)% of this Coin's final damage"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

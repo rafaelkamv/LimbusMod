@@ -1,0 +1,26 @@
+{
+    "7777778": {
+        "a": 0,
+        "id": "7777778",
+        "name": "The Grey Eclipse",
+        "desc": "Upon entering the Encounter for the first time, gain [Attilio]\nBegins Encounter with 25 SP\nTurn End: If an enemy has less than 70% HP left, gain [GreyEclipseShin]",
+        "summary": "",
+        "flavor": "\"Alright, so... Your color scheme is all grey, and you have that insane speed, how about...\"\n\n\"The Silver Speed?\"\n\n\"No! The Grey Eclipse!\""
+    },
+    "7777779": {
+        "a": 0,
+        "id": "7777779",
+        "name": "Spada a Striscia",
+        "desc": "On Clash Win, gain 1 [Volonta]\n- Gain additional 1 [Volonta] on Critical Hits (2 times per turn)",
+        "summary": "",
+        "flavor": "A long, slender, and lightweight one-handed weapon optimized primarily for linear thrusts, speed, and distance control in unarmored duels."
+    },
+    "7777780": {
+        "a": 0,
+        "id": "7777780",
+        "name": "The Prodigy of The Cinq Association",
+        "desc": "Turn End: If this unit was Staggered for the first time in this Encounter while under this effect, recover from Stagger, and gain 2 [Volonta] (excluding forced stagger)\n\nIn the turn ⯀⯀⯀⯀⯀ equips \"With Great Force - Cavazione\" this unit gains [GreyEclipseShin] permanently\n\nUnless Reused via external effects, Luka Atticus' Skill \"Rapido Impalamento\" can be used up to 2 times per turn",
+        "summary": "",
+        "flavor": ""
+    }
+}
